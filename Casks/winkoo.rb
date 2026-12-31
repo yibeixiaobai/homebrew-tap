@@ -2,8 +2,8 @@ cask "winkoo" do
   arch arm: "aarch64", intel: "x64"
 
   version "1.1.6"
-  sha256 arm: "b5d749820df8c53e8be94349b8753ee7d8389b12e2c2baa6280ce6c530c1d639",
-         intel: "2954a72e22686e2e5a9e6f7484bf9c6f85ecfbb15ce779c756d697135bec8265"
+  sha256 arm: "443ee9c75802d201472a0b0f89e729355e7285e3c6b96c1a57ffa695fa2731d8",
+         intel: "ddeb89a96797bbaae827514eb90ca461893d6f4701058b7865ed52b337b1f28c"
 
   url "https://github.com/yibeixiaobai/winkoo-agent/releases/download/v#{version}/Winkoo_#{version}_#{arch}.dmg",
       verified: "github.com/yibeixiaobai/winkoo-agent/"
